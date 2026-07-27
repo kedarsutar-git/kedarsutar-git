@@ -45,5 +45,33 @@ Artificial Intelligence • Machine Learning • Deep Learning • Generative AI
   <img src="https://leetcode-badge-showcase.vercel.app/api?username=kedar-sutar&theme=dark" />
 </p>
 
+---
 
+# 💻 LeetCode Stats
+
+<p align="center">
+
+<img src="https://leetcard.jacoblin.cool/kedar-sutar?theme=dark&font=Baloo&ext=contest"/>
+
+</p>
+
+---
+
+# 🏆 LeetCode Badges
+
+<p align="center">
+
+<a href="https://leetcode.com/u/kedar-sutar/">
+<img src="https://img.shields.io/badge/🏆%20100%20Days%20Badge%202026-LeetCode-orange?style=for-the-badge"/>
+</a>
+
+</p>
+
+> **Achievements**
+>
+> ✅ 100 Days Badge 2026  
+> 🔥 Daily LeetCode Practice  
+> 🚀 Solving DSA Every Day
+
+---
 
