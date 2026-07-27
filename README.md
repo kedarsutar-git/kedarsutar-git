@@ -39,18 +39,13 @@ Artificial Intelligence • Machine Learning • Deep Learning • Generative AI
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/kedar-sutar?theme=dark&font=Baloo&ext=heatmap)
 
-## 📈 LeetCode Activity
+## 🏅 LeetCode Badges
 
 <p align="center">
   <img src="https://leetcode-badge-showcase.vercel.app/api?username=kedar-sutar&theme=dark" />
 </p>
 
-## 🏅 LeetCode Badges
 
-<p align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=kedar-sutar&theme=dark" alt="LeetCode Badges" />
-</p>
----
 # 📫 Reach Me
 
 📧 Email: kedar.sutar400@gmail.com
