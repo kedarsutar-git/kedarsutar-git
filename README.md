@@ -46,6 +46,12 @@ Artificial Intelligence • Machine Learning • Deep Learning • Generative AI
 </p>
 
 ---
+# 📫 Reach Me
 
+📧 Email: kedar.sutar400@gmail.com
+
+🌍 Phone number :9699689061
+
+⭐ If you like my work, don't forget to star my repositories.
 
 
