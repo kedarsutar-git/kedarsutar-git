@@ -45,6 +45,11 @@ Artificial Intelligence • Machine Learning • Deep Learning • Generative AI
   <img src="https://leetcode-badge-showcase.vercel.app/api?username=kedar-sutar&theme=dark" />
 </p>
 
+## 🏅 LeetCode Badges
+
+<p align="center">
+  <img src="https://leetcode-badge-showcase.vercel.app/api?username=kedar-sutar&theme=dark" alt="LeetCode Badges" />
+</p>
 ---
 # 📫 Reach Me
 
