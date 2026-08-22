@@ -26,6 +26,19 @@ Artificial Intelligence • Machine Learning • Deep Learning • Generative AI
 [![GitHub Streak](https://streak-stats.demolab.com?user=kedarsutar-git&theme=dark)](https://git.io/streak-stats)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=kedarsutar-git&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+## 🧑‍💻 LeetCode Progress
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/kedar-sutar?theme=dark&ext=heatmap&animation=false" width="500" />
+  <img src="https://leetcard.jacoblin.cool/kedar-sutar?theme=dark&ext=activity&animation=false" width="500" />
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/kedar-sutar/">
+    🔗 View My LeetCode Profile
+  </a>
+</p>
+
 ## 📈 Contribution Graph
 
 [![Kedar's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kedarsutar-git&theme=github-compact)](https://github.com/kedarsutar-git)
