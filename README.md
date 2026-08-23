@@ -33,11 +33,7 @@ Artificial Intelligence • Machine Learning • Deep Learning • Generative AI
   <img src="https://leetcard.jacoblin.cool/kedar-sutar?theme=dark&ext=activity&animation=false" width="500" />
 </p>
 
-<p align="center">
-  <a href="https://leetcode.com/u/kedar-sutar/">
-    🔗 View My LeetCode Profile
-  </a>
-</p>
+![LeetCode Recent Activities](https://leetcard.jacoblin.cool/kedar-sutar?theme=dark&ext=activity)
 
 ## 📈 Contribution Graph
 
