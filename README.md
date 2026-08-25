@@ -27,12 +27,6 @@ Artificial Intelligence • Machine Learning • Deep Learning • Generative AI
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=kedarsutar-git&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 
-
-## 📈 Contribution Graph
-
-[![Kedar's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=kedarsutar-git&theme=github-compact)](https://github.com/kedarsutar-git)
-
-
 ---
 [![](https://komarev.com/ghpvc/?username=kedarsutar-git&icon=0&color=0)](https://visitcount.itsvg.in)
 
