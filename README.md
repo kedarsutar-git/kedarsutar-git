@@ -41,6 +41,7 @@ Artificial Intelligence • Machine Learning • Deep Learning • Generative AI
   <img src="https://leetcode-badge-showcase.vercel.app/api?username=kedar-sutar&theme=dark" />
 </p>
 
+![Profile Views](https://komarev.com/ghpvc/?username=kedarsutar-git&label=Profile%20Views&color=0e75b6&style=flat)
 
 # 📫 Reach Me
 
