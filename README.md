@@ -18,11 +18,11 @@ Artificial Intelligence • Machine Learning • Deep Learning • Generative AI
 ## 📄 CV & Resume
 
 <p align="center">
-  <a href="https://github.com/kedarsutar-git/Resume/blob/main/Kedar_Sutar_CV.pdf">
-    <img src="https://img.shields.io/badge/Download-CV-blue?style=for-the-badge&logo=adobeacrobatreader" />
+  <a href="https://github.com/kedarsutar-git/CV-repository">
+    <img src="https://img.shields.io/badge/View-CV-blue?style=for-the-badge&logo=adobeacrobatreader" />
   </a>
-  <a href="https://github.com/kedarsutar-git/Resume/blob/main/Kedar_Sutar_Resume.pdf">
-    <img src="https://img.shields.io/badge/Download-Resume-red?style=for-the-badge&logo=adobeacrobatreader" />
+  <a href="https://github.com/kedarsutar-git/Resume-repository">
+    <img src="https://img.shields.io/badge/View-Resume-red?style=for-the-badge&logo=adobeacrobatreader" />
   </a>
 </p>
 
