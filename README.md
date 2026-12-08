@@ -15,6 +15,16 @@ I am **Kedar Sutar**, an aspiring **AI and Machine Learning Engineer** with a st
 
 Artificial Intelligence • Machine Learning • Deep Learning • Generative AI • Data Science • Open Source Development
 
+## 📄 CV & Resume
+
+<p align="center">
+  <a href="https://github.com/kedarsutar-git/Resume/blob/main/Kedar_Sutar_CV.pdf">
+    <img src="https://img.shields.io/badge/Download-CV-blue?style=for-the-badge&logo=adobeacrobatreader" />
+  </a>
+  <a href="https://github.com/kedarsutar-git/Resume/blob/main/Kedar_Sutar_Resume.pdf">
+    <img src="https://img.shields.io/badge/Download-Resume-red?style=for-the-badge&logo=adobeacrobatreader" />
+  </a>
+</p>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/kedar-sutar?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kedarsutar37@gmail.com) 
